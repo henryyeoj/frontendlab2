@@ -10,6 +10,11 @@ export default function Homepage({ navigation }) {
                <Button 
                title="Register" 
                onPress={() => navigation.navigate('Register')}/>
+
+               <Button
+               title="View all users"
+               onPress={()=> navigation.navigate('UserList')}/>
+
            </View>
        </View>
     );
